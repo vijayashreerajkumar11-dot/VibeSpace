@@ -1,4 +1,4 @@
-# 💙 VibeSpace – Full-Stack Social Media Platform
+#  VibeSpace – Full-Stack Social Media Platform
 
 <p align="center">
   <b>Connect. Share. Communicate. Explore.</b>
@@ -198,4 +198,4 @@ Through this project, practical experience was gained in frontend development, b
 
 ⭐ If you find this project interesting, feel free to explore the repository!
 
-**Built with 💙 by Vijayashree R.**
+**Built by Vijayashree R.**
