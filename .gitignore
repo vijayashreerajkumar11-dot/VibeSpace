@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+dist-ssr/
+.dist/
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# Local backups
+**/App_backup.jsx
